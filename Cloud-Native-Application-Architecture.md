@@ -29,7 +29,7 @@ This is the repository for the UdaConnect MVP, a refactoring based on the POC ap
 
 The diagram below presents the current architecture adopted for the MVP:
 
-![Solution Architecture](docs/architecture_design.png)
+![architecture_design.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1626015110310/Z-2u6lb4M8.png)
 
 ## Running the Project
 
